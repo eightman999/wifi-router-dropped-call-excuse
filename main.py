@@ -1,9 +1,9 @@
 import os
 
 MESSAGE = (
-    "Sorry I dropped your call - your neighbor's microwave hit my "
-    "channel and started talking trash, so I had to go defend the "
-    "family honor."
+    "I dropped your call because the microwave next door challenged me "
+    "on my own channel, and no router in this house loses a turf war "
+    "before dinner."
 )
 
 
